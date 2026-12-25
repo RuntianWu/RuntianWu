@@ -20,6 +20,7 @@ licensed. More at **[runtianwu.com/software](https://runtianwu.com/software/)**.
 - **[Pocket](https://github.com/RuntianWu/Pocket)** — menu bar organizer with visible and hidden groups, every icon one click away.
 - **[DockAnchor](https://github.com/RuntianWu/DockAnchor)** — pins the Dock to one display across multiple monitors.
 - **[MiddleClick AutoScroll](https://github.com/RuntianWu/MiddleClick-AutoScroll-Safari)** — classic middle-click autoscroll for Safari.
+- **[Urgent Reminders](https://github.com/RuntianWu/urgent-reminders)** — adds Apple Reminders with Urgent (the alarm) on, from AppleScript, the command line or an AI agent.
 
 #### Genomics
 
